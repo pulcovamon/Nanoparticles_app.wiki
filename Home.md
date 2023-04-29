@@ -1,6 +1,5 @@
 ## Example how algorithm works
 
-Diagram, which shows, how algorithm works.
 ![algoritmus](https://user-images.githubusercontent.com/115579465/235314531-76904a24-dc99-48b3-abae-659e67e1ae5d.png)
 
 ## Input:
