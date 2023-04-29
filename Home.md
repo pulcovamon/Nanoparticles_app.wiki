@@ -21,3 +21,7 @@ I am using otsu thresholding method and combination of erosion and dilation for 
 First the program performs watershed algorithm with seeds from distance map. HT is performed on regions where NPs are overlapping.
 
 ![AuNP_20nm_001](https://user-images.githubusercontent.com/115579465/235315153-b3f9af3e-1d03-4586-9ded-afce07e8cee8.jpg)
+
+## Histogram of sizes:
+
+![AuNP_20nm_001hist](https://user-images.githubusercontent.com/115579465/235316062-6e918419-23d2-423a-bb19-abf1e19f3bc1.jpg)
