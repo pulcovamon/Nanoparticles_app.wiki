@@ -1,8 +1,10 @@
 ### Welcome to the Nanoparticles_app wiki!
 
-Diagram which shows how algorithm works.
+Diagram, which shows, how algorithm works.
 ![algoritmus](https://user-images.githubusercontent.com/115579465/235314531-76904a24-dc99-48b3-abae-659e67e1ae5d.png)
 
+## Input:
+Inputs are TEM images of gold nanoparticles and nanorods and .json file, which describes them.
 ![AuNP_20nm_001](https://user-images.githubusercontent.com/115579465/235315136-f2173148-38ec-440f-ae9f-2d41e605c332.jpg)
 
 ## Filtering:
