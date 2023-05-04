@@ -15,6 +15,7 @@ I am using median filtering with kernel size dependent on image scale.
 
 ## Binarizing:
 I am using otsu thresholding method and combination of erosion and dilation for removing small holes and small objects (clearing image).
+I also use Canny edge detection and subtraction of these edges from binary image for better NPs separation.
 
 ![binarized](https://user-images.githubusercontent.com/115579465/235315021-66053239-e9e1-4e93-a9af-a6e315ff07ae.png)
 
