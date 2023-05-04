@@ -1,4 +1,4 @@
-## Problem with nanorods
+## Nanorod images are more difficult for analyzing
 
 Nanorods samples were wet, so the background of images is inhomogenous.
 
