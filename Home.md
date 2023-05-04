@@ -27,4 +27,6 @@ First the program performs watershed algorithm with seeds from distance map. HT 
 
 ## Histogram of sizes:
 
-![AuNP_20nm_001hist](https://user-images.githubusercontent.com/115579465/235316062-6e918419-23d2-423a-bb19-abf1e19f3bc1.jpg)
+![AuNP_20nm_001hist](https://user-images.githubusercontent.com/115579465/236340486-b77f9646-55d3-4378-be5c-fee310b44add.jpg)
+
+
