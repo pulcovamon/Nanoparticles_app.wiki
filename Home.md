@@ -23,7 +23,7 @@ I also use Canny edge detection and subtraction of these edges from binary image
 ## Watershed and Hough transform
 First the program performs watershed algorithm with seeds from distance map. HT is performed on regions where NPs are overlapping.
 
-![AuNP_20nm_001](https://user-images.githubusercontent.com/115579465/235315153-b3f9af3e-1d03-4586-9ded-afce07e8cee8.jpg)
+![AuNP_20nm_001](https://user-images.githubusercontent.com/115579465/236340661-718dd8a2-6952-4188-8ac1-24567b9d1b12.jpg)
 
 ## Histogram of sizes:
 
