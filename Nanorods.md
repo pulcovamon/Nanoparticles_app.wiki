@@ -14,3 +14,9 @@ There is also problem with watershed, which oversegments particles or is not abl
 
 ![AuNR_A800nm_002](https://user-images.githubusercontent.com/115579465/236341285-5990f068-4359-4184-8b07-afce1ce9e1bb.jpg)
 
+Some nanorods images are simpler for segmentation. Segmentation performs very well on this image:
+
+![AuNR_A800nm_001](https://user-images.githubusercontent.com/115579465/236343265-26d20079-df04-4e5c-b349-55c207b7ace6.jpg)
+
+
+
