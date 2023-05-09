@@ -8,8 +8,7 @@ These seeds are difficult to find and there are plenty of possibilities how to d
 * Chiwoo P. et al., Segmentation, inference and classification of partially overlapping nanoparticles, IEEE transactions on pattern analysis and machine intelligence
 
 There is my implementation of ultimate erosion:
-... python
-
+```python
 seeds = np.zeros(binary.shape, dtype=np.uint8)
         mask = binary.copy()
 
@@ -30,5 +29,4 @@ seeds = np.zeros(binary.shape, dtype=np.uint8)
             mask = regions > 0
 
         seeds = dilation(seeds)
-
-...
+```
