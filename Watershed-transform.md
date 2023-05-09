@@ -1,6 +1,6 @@
 ## One of two used segmentation algorithms
 
-Principle of watershed:
+### Principle of watershed
 ![watershed](https://github.com/pulcovamon/Nanoparticles_app/assets/115579465/907ca831-4e92-46fa-bd24-fa55317c4c24)
 image taken from: [Wikipedia](https://commons.wikimedia.org/wiki/File:Watershed_transform_-_flood_interpretation.svg)
 
@@ -8,6 +8,7 @@ This algorithm can divide particles which are partially overlapping.
 Watershed transform works on principle of gradual flooding of binary mask from small connected regions called seeds.
 These seeds are difficult to find and there are plenty of possibilities how to do that. According to [paper](https://ieeexplore.ieee.org/document/6256672) I decided to try perform ultimate erosion, which works on principle of loop with morphological erosion, which ends while roi (one seed) is convex. I did not manage to erode mask into perfect convex shapes, so it ends when different of convex hull and roi is 10 times smaller then size of roi.
 
+### Ultimate erosion code example
 There is my implementation of ultimate erosion:
 ```python
 seeds = np.zeros(binary.shape, dtype=np.uint8)
