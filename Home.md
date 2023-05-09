@@ -19,14 +19,12 @@ I also use Canny edge detection and subtraction of these edges from binary image
 
 ![binarized](https://user-images.githubusercontent.com/115579465/235315021-66053239-e9e1-4e93-a9af-a6e315ff07ae.png)
 
-
 ## Watershed and Hough transform
 First the program performs watershed algorithm with seeds from distance map. HT is performed on regions where NPs are overlapping.
 
-![AuNP_20nm_001](https://user-images.githubusercontent.com/115579465/236340661-718dd8a2-6952-4188-8ac1-24567b9d1b12.jpg)
+![AuNP_20nm_001](https://github.com/pulcovamon/Nanoparticles_app/assets/115579465/4d938310-0caf-4518-a557-898680bf44cc)
 
-## Histogram of sizes:
 
-![AuNP_20nm_001hist](https://user-images.githubusercontent.com/115579465/236340486-b77f9646-55d3-4378-be5c-fee310b44add.jpg)
+
 
 
