@@ -6,9 +6,7 @@ image taken from: [Wikipedia](https://commons.wikimedia.org/wiki/File:Watershed_
 
 This algorithm can divide particles which are partially overlapping.
 Watershed transform works on principle of gradual flooding of binary mask from small connected regions called seeds.
-These seeds are difficult to find and there are plenty of possibilities how to do that. According to paper* I decided to try perform ultimate erosion, which works on principle of loop with morphological erosion, which ends while roi (one seed) is convex. I did not manage to erode mask into perfect convex shapes, so it ends when different of convex hull and roi is 10 times smaller then size of roi.
-
-*[Chiwoo P. et al., Segmentation, inference and classification of partially overlapping nanoparticles, IEEE transactions on pattern analysis and machine intelligence](Chiwoo P. et al., Segmentation, inference and classification of partially overlapping nanoparticles, IEEE transactions on pattern analysis and machine intelligence)
+These seeds are difficult to find and there are plenty of possibilities how to do that. According to [paper](https://ieeexplore.ieee.org/document/6256672) I decided to try perform ultimate erosion, which works on principle of loop with morphological erosion, which ends while roi (one seed) is convex. I did not manage to erode mask into perfect convex shapes, so it ends when different of convex hull and roi is 10 times smaller then size of roi.
 
 There is my implementation of ultimate erosion:
 ```python
