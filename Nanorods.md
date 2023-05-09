@@ -10,13 +10,10 @@ Some nanorods also contain bright parts, so there is problem with segmentation, 
 
 These particles can be eliminated, so the algorithm does not take them in account.
 
-There is also problem with watershed, which oversegments particles or is not able to divide them well, so I don't use distance map as I do with nanoparticles. Instead I use morphological erosion to separate particles and these are used as seeds for watershed. This part still doesn't perform well, optimizing is in process.
+There is also problem with watershed, which oversegments particles or is not able to divide them well. This problem was solved with repeated erosion (ultimate erosion), which gives illegible seeds for watershed. There us also problem with bright parts in some nanorods. These nanorods were also oversegmented, so program detects them and removes them from evaluation.
 
-![AuNR_A800nm_002](https://user-images.githubusercontent.com/115579465/236341285-5990f068-4359-4184-8b07-afce1ce9e1bb.jpg)
+![AuNR_A800nm_002](https://github.com/pulcovamon/Nanoparticles_app/assets/115579465/056c6223-ff73-44ac-8cfb-883ded6e3603)
 
-Some nanorods images are simpler for segmentation. Segmentation performs very well on this image:
-
-![AuNR_A800nm_001](https://user-images.githubusercontent.com/115579465/236343265-26d20079-df04-4e5c-b349-55c207b7ace6.jpg)
 
 
 
